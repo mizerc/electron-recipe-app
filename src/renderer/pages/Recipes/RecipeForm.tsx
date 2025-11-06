@@ -353,7 +353,7 @@ const IngredientsList = styled.div`
 `;
 
 const IngredientItem = styled.div`
-  background: #f9fafb;
+  background: #f5f7f5;
   padding: 16px;
   border-radius: 8px;
   display: flex;
@@ -371,11 +371,11 @@ const IngredientFields = styled.div`
 const IngredientField = styled.div``;
 
 const RemoveButton = styled(Button)`
-  background: #ef4444;
+  background: #e07856;
   white-space: nowrap;
   
   &:hover {
-    background: #dc2626;
+    background: #d6663f;
   }
 `;
 
@@ -383,7 +383,7 @@ const EmptyMessage = styled.div`
   text-align: center;
   padding: 32px;
   color: #9ca3af;
-  background: #f9fafb;
+  background: #f5f7f5;
   border-radius: 8px;
 `;
 

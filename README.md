@@ -2,6 +2,21 @@
 
 A professional, enterprise-level Electron application for managing foods and recipes, built with a clean architecture and modern technologies.
 
+## 📸 Screenshots
+
+### Dashboard
+
+![Dashboard](./screenshots/ss1.png)
+*Overview with statistics and quick access to foods and recipes*
+
+### Foods Management
+![Foods List](./screenshots/ss2.png)
+*Manage your food database with nutritional information*
+
+### Recipe Management
+![Recipe List](./screenshots/ss3.png)
+*Create and organize your recipes*
+
 ## 🏗️ Architecture
 
 This application follows enterprise architecture principles with clear separation of concerns:
@@ -172,11 +187,11 @@ This will:
 ## 🎨 Design System
 
 ### Colors
-- Primary: Linear gradient (#667eea → #764ba2)
-- Background: #f5f5f5
+- Primary: Linear gradient (#8ba888 → #92b4a7) - Natural sage to mint
+- Background: #fafaf8 - Warm light
 - Cards: White with subtle shadows
 - Text: Gray scale (#111827 → #9ca3af)
-- Error: #ef4444
+- Error: #e07856 - Soft terracotta
 
 ### Typography
 - System fonts for optimal performance

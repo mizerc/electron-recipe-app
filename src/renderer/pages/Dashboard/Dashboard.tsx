@@ -280,7 +280,7 @@ const Item = styled.div`
   }
 
   &:hover {
-    background: #f9fafb;
+    background: #f5f7f5;
   }
 `;
 
@@ -346,7 +346,7 @@ const WelcomeCard = styled(Card)`
   display: flex;
   align-items: center;
   padding: 32px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #8ba888 0%, #92b4a7 100%);
   color: white;
 `;
 

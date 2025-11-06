@@ -141,13 +141,13 @@ npm run dev
 ## 🎨 Design System
 
 ### Color Palette
-- **Primary Gradient**: #667eea → #764ba2
-- **Background**: #f5f5f5
+- **Primary Gradient**: #8ba888 → #92b4a7 (soft sage to mint)
+- **Background**: #fafaf8 (warm light)
 - **Card Background**: #ffffff
 - **Text Primary**: #111827
 - **Text Secondary**: #6b7280
 - **Text Tertiary**: #9ca3af
-- **Error**: #ef4444
+- **Error**: #e07856 (soft terracotta)
 - **Success**: #10b981
 
 ### Typography

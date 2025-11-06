@@ -40,7 +40,7 @@ const TopBarContainer = styled.header`
   align-items: center;
   width: 100%;
   height: 64px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #8ba888 0%, #92b4a7 100%);
   color: white;
   padding: 0 32px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);

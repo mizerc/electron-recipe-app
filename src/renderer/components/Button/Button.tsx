@@ -13,27 +13,27 @@ export const Button = styled.button<{ variant?: 'primary' | 'secondary' | 'dange
     switch (props.variant) {
       case 'danger':
         return `
-          background: #ef4444;
+          background: #e07856;
           color: white;
           &:hover {
-            background: #dc2626;
+            background: #d6663f;
           }
         `;
       case 'secondary':
         return `
-          background: #e5e7eb;
+          background: #e8ebe7;
           color: #374151;
           &:hover {
-            background: #d1d5db;
+            background: #dae0d6;
           }
         `;
       default:
         return `
-          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          background: linear-gradient(135deg, #8ba888 0%, #92b4a7 100%);
           color: white;
           &:hover {
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+            box-shadow: 0 4px 12px rgba(139, 168, 136, 0.4);
           }
         `;
     }
@@ -62,7 +62,7 @@ export const IconButton = styled.button`
   transition: all 0.2s ease;
 
   &:hover {
-    background: #f3f4f6;
+    background: #f0f3f0;
     color: #374151;
   }
 

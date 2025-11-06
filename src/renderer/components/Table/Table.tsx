@@ -79,7 +79,7 @@ const TableRow = styled.tr<{ clickable?: boolean }>`
   ${props => props.clickable && `
     cursor: pointer;
     &:hover {
-      background-color: #f9fafb;
+      background-color: #f5f7f5;
     }
   `}
 
@@ -94,7 +94,7 @@ const TableHeader = styled.th<{ width?: string }>`
   font-weight: 600;
   font-size: 14px;
   color: #374151;
-  background-color: #f9fafb;
+  background-color: #f5f7f5;
   ${props => props.width && `width: ${props.width};`}
 `;
 

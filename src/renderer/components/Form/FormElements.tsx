@@ -22,12 +22,12 @@ export const Input = styled.input`
   
   &:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #8ba888;
+    box-shadow: 0 0 0 3px rgba(139, 168, 136, 0.15);
   }
 
   &:disabled {
-    background-color: #f3f4f6;
+    background-color: #f0f3f0;
     cursor: not-allowed;
   }
 `;
@@ -45,12 +45,12 @@ export const TextArea = styled.textarea`
   
   &:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #8ba888;
+    box-shadow: 0 0 0 3px rgba(139, 168, 136, 0.15);
   }
 
   &:disabled {
-    background-color: #f3f4f6;
+    background-color: #f0f3f0;
     cursor: not-allowed;
   }
 `;
@@ -66,12 +66,12 @@ export const Select = styled.select`
   
   &:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #8ba888;
+    box-shadow: 0 0 0 3px rgba(139, 168, 136, 0.15);
   }
 
   &:disabled {
-    background-color: #f3f4f6;
+    background-color: #f0f3f0;
     cursor: not-allowed;
   }
 `;
@@ -89,7 +89,7 @@ export const FormActions = styled.div`
 `;
 
 export const ErrorMessage = styled.div`
-  color: #ef4444;
+  color: #e07856;
   font-size: 14px;
   margin-top: 8px;
 `;

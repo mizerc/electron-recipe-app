@@ -132,7 +132,7 @@ const ActionButton = styled.button`
   transition: all 0.2s ease;
 
   &:hover {
-    background: #f3f4f6;
+    background: #f0f3f0;
     color: #374151;
   }
 `;
@@ -148,6 +148,6 @@ const ErrorMessage = styled.div`
   text-align: center;
   padding: 48px;
   font-size: 16px;
-  color: #ef4444;
+  color: #e07856;
 `;
 
